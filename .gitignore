@@ -1,0 +1,17 @@
+.pio/
+.vscode/
+.idea/
+
+backup-*/
+
+*.log
+*.tmp
+*.bak
+*.zip
+
+firmware.bin
+firmware.elf
+firmware.map
+
+Thumbs.db
+Desktop.ini

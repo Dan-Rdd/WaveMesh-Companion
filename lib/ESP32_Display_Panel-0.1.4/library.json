@@ -1,0 +1,22 @@
+{
+  "name": "ESP32_Display_Panel",
+  "version": "0.1.4-local",
+  "build": {
+    "srcDir": "src",
+    "srcFilter": [
+      "+<ESP_Panel.cpp>",
+      "+<backlight/ESP_PanelBacklight.cpp>",
+      "+<bus/ESP_PanelBus.cpp>",
+      "+<bus/I2C.cpp>",
+      "+<bus/RGB.cpp>",
+      "+<bus/base/esp_lcd_panel_io_3wire_spi.c>",
+      "+<host/ESP_PanelHost.cpp>",
+      "+<lcd/ESP_PanelLcd.cpp>",
+      "+<lcd/ST7262.cpp>",
+      "+<touch/ESP_PanelTouch.cpp>",
+      "+<touch/GT911.cpp>",
+      "+<touch/base/esp_lcd_touch.c>",
+      "+<touch/base/esp_lcd_touch_gt911.c>"
+    ]
+  }
+}
