@@ -2,7 +2,7 @@
 
 `WaveMesh Companion` turns the Waveshare `ESP32-S3-Touch-LCD-4.3` into a dedicated touchscreen client for a separate MeshCore radio node.
 
-This project is intentionally a `BLE companion`, not a direct LoRa host. Your existing MeshCore node keeps the radio, contacts, and mesh state, while the Waveshare board provides the local UI.
+This project is intentionally a `BLE companion`, not a direct LoRa host (I tried removing the TF card and use the SPI pins for direct rfm95w but had issues so stuck with ble). Your existing MeshCore node keeps the radio, contacts, and mesh state, while the Waveshare board provides the local UI.
 
 ## Architecture
 
